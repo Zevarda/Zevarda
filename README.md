@@ -37,20 +37,23 @@ My journey is all about continuous learning, collaboration, and pushing the boun
 | **zv-parkingjob** | Vehicle Parking Job | Lua | [Repo](https://github.com/DavensDev/zv-parkingjob) |
 
 
-## GitHub Stats (Stable)
+## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Zevarda&color=blue&style=flat" alt="Profile Views"/>
+  <!-- Profile Views alternatif menggunakan Shields.io -->
+  <img src="https://komarev.com/ghpvc/?username=Zevarda&color=007ec6&style=flat-square" alt="Profile Views"/>
   <img src="https://img.shields.io/github/followers/Zevarda?style=social" alt="Followers"/>
   <img src="https://img.shields.io/github/stars/Zevarda?style=social" alt="Stars"/>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Zevarda&theme=radical&hide_border=true" alt="GitHub Streak"/>
+  <!-- Streak Stats (Demolab masih aktif) -->
+  <img src="https://streak-stats.demolab.com?user=Zevarda&theme=radical&hide_border=true&date_format=j%20M%20Y" alt="GitHub Streak"/>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Zevarda&theme=react-dark&hide_border=true" alt="Contribution Graph"/>
+  <!-- Kartu Bahasa yang Paling Sering Digunakan (Pengganti grafik aktivitas yang sering error) -->
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Zevarda&layout=compact&theme=radical&hide_border=true" alt="Top Languages"/>
 </p>
 
 
