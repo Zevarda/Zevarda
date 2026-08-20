@@ -1,16 +1,59 @@
-## Hi there 👋
+<!-- Profile README: Zevarda/Zevarda -->
 
-<!--
-**Zevarda/Zevarda** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">Hi there 👋, I'm Zeva</h1>
+<p align="center">
+   Lua Developer | FiveM Scripting | Game Mods | UI/UX Designer | Graphic Designer | JavaScript Programmer | Android Developer | Teacher
+</p>
 
-Here are some ideas to get you started:
+## About Me  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+I'm a passionate <b>developer and designer</b> who loves to combine creativity with functionality.  
+With experience in <b>UI/UX design, graphic design, and programming</b> (JavaScript, Android, Lua for FiveM), I focus on building digital experiences that are not only efficient but also visually engaging.  
+Beyond coding and design, I also share my knowledge as a <b>teacher</b>, helping others to grow in both technical and creative fields.  
+My journey is all about continuous learning, collaboration, and pushing the boundaries of what's possible in tech and design.
+</p>
+
+
+##  Tech Stack
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white"/>
+  <img src="https://img.shields.io/badge/FiveM-FF5500?style=for-the-badge&logo=rockstar-games&logoColor=white"/>
+  <img src="https://img.shields.io/badge/QBCore-4A90E2?style=for-the-badge&logo=codeigniter&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</p>
+
+
+##  Featured Projects
+
+| Project | Description | Tech | Link |
+|---------|-------------|------|------|
+| **zv-dutylog** | Discord Duty Log for QB-Core | Lua | [Repo](https://github.com/DavensDev/zv-dutylog) |
+| **zv-binocular** | Immersive binocular script for FiveM | Lua | [Repo](https://github.com/DavensDev/zv-binocular) |
+| **zv-bkmlaundry** | Roleplay money laundering system | Lua | [Repo](https://github.com/DavensDev/zv-bkmlaundry) |
+| **zv-rentvehicle** | Vehicle rental (multi-framework) | Lua | [Repo](https://github.com/DavensDev/zv-rentvehicle) |
+| **zv-parkingjob** | Vehicle Parking Job | Lua | [Repo](https://github.com/DavensDev/zv-parkingjob) |
+
+
+## GitHub Stats (Stable)
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Zevarda&color=blue&style=flat" alt="Profile Views"/>
+  <img src="https://img.shields.io/github/followers/Zevarda?style=social" alt="Followers"/>
+  <img src="https://img.shields.io/github/stars/Zevarda?style=social" alt="Stars"/>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Zevarda&theme=radical&hide_border=true" alt="GitHub Streak"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Zevarda&theme=react-dark&hide_border=true" alt="Contribution Graph"/>
+</p>
+
+
+
+
+ From [Zeva](https://github.com/DavensDev)
