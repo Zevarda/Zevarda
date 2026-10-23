@@ -48,11 +48,13 @@
 
 | Project | Description | Framework / Tech | Link |
 | :--- | :--- | :--- | :---: |
+| **[NEW]****zv-craft** | Multiframework Crafting system | Lua | [Repository](https://github.com/Zevarda/zv_craft) |
 | **zv-dutylog** | Discord Duty Log system for QB-Core | Lua / Discord API | [Repository](https://github.com/Zevarda/zv-dutylog) |
 | **zv-binocular** | Immersive binocular script for FiveM | Lua | [Repository](https://github.com/Zevarda/zv-binocular) |
 | **zv-bkmlaundry** | Roleplay money laundering mechanics | Lua / QB-Core | [Repository](https://github.com/Zevarda/zv-bkmlaundry) |
 | **zv-rentvehicle** | Multi-framework vehicle rental system | Lua | [Repository](https://github.com/Zevarda/zv-rentvehicle) |
 | **zv-parkingjob** | Interactive vehicle parking job script | Lua | [Repository](https://github.com/Zevarda/zv-parkingjob) |
+
 
 </div>
 
